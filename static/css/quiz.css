@@ -1,0 +1,116 @@
+
+/* ===== QUIZ PAGE ===== */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(ellipse 120% 80% at 60% 110%, #00A8CE 0%, #00C8F0 45%, #5DE8FF 100%);
+  margin: 0;
+  min-height: 100vh;
+}
+
+.quiz-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.content-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* ===== TITLE ===== */
+h2 {
+  color: #ffffff;
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(40px, 6vw, 60px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  margin: 20px 0;
+  text-align: center;
+}
+
+/* ===== BUTTONS CONTAINER ===== */
+.buttons-container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 350px;
+}
+
+/* ===== BUTTONS ===== */
+.quiz-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px auto;
+  padding: 15px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+  font-weight: bold;
+  font-family: 'Baloo 2', 'Arial Rounded MT Bold', Arial, sans-serif;
+}
+
+.contas {
+  background: #42a5f5;
+  box-shadow: 1px 1px 10px rgba(66,165,245,0.4);
+}
+
+.contexto {
+  background: #ff7b9c;
+  box-shadow: 1px 1px 10px rgba(255,123,156,0.4);
+}
+
+.quiz-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .content-wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .quiz-page {
+    padding: 20px 10px;
+    gap: 20px;
+  }
+
+  .buttons-container {
+    padding: 20px;
+    max-width: 100%;
+  }
+
+  h2 {
+    margin: 10px 0;
+  }
+
+  .content-wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
