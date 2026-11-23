@@ -65,8 +65,8 @@
 
 .mascote_voando {
     position: fixed;
-    top: 40%;
-    right: 2vw;
+    top: 50%;
+    right: 10vw;
     width: 400px;
     height: auto;
     pointer-events: none;

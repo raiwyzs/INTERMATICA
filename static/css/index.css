@@ -167,7 +167,7 @@ body {
 .hero-mascote {
     position: fixed;
     bottom: 0;
-    right: 5vw;
+    right: 3vw;
     display: flex;
     align-items: flex-end;
     justify-content: center;
